@@ -74,7 +74,7 @@ With this, they indicate that, even though they themselves have created this rep
     "OnBehalfOf": {
         "ComplainantOrg": "Parents against CSAM",
         "ComplainantOrgDomain": "parents-against-csam-example.org",
-        "ComplainantOrgDomain": "info@parents-against-csam-example.org"
+        "ComplainantOrgEmail": "info@parents-against-csam-example.org"
     },
     "Disclosure": true,
     "Report": {
